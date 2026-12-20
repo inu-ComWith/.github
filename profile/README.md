@@ -76,12 +76,12 @@ flowchart LR
 #### 💻 Frontend
 | | |
 |:-:|:-:|
-| <img src="https://github.com/seoyoon-36.png" width="100"/><br/>**[이름]**<br/>[@seoyoon-36](https://github.com/seoyoon-36) | <img src="https://github.com/chaeheesu.png" width="100"/><br/>**[이름]**<br/>[@chaeheesu](https://github.com/chaeheesu) |
+| <img src="https://github.com/seoyoon-36.png" width="100"/><br/>**[조서윤]**<br/>[@seoyoon-36](https://github.com/seoyoon-36) | <img src="https://github.com/chaeheesu.png" width="100"/><br/>**[채희수]**<br/>[@chaeheesu](https://github.com/chaeheesu) |
 
 #### ⚙️ Backend
 | | | |
 |:-:|:-:|:-:|
-| <img src="https://github.com/gihyeon23.png" width="100"/><br/>**[이름]**<br/>[@gihyeon23](https://github.com/gihyeon23) | <img src="https://github.com/gangh0824.png" width="100"/><br/>**[이름]**<br/>[@gangh0824](https://github.com/gangh0824) | <img src="https://github.com/gusxor0901.png" width="100"/><br/>**[이름]**<br/>[@gusxor0901](https://github.com/gusxor0901) |
+| <img src="https://github.com/gihyeon23.png" width="100"/><br/>**[유기현]**<br/>[@gihyeon23](https://github.com/gihyeon23) | <img src="https://github.com/gangh0824.png" width="100"/><br/>**[박강혁]**<br/>[@gangh0824](https://github.com/gangh0824) | <img src="https://github.com/gusxor0901.png" width="100"/><br/>**[홍현택]**<br/>[@gusxor0901](https://github.com/gusxor0901) |
 
 ---
 
