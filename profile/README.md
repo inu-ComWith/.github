@@ -95,4 +95,4 @@ flowchart LR
 ---
 
 📅 **개발 기간**: 2026.08 ~ 진행 중
-📧 **문의**: [팀 이메일] <!-- TODO -->
+📧 **문의**: [jeongbobada.team@gmail.com] <!-- TODO -->
